@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": "task_1",
+      "command": "sync_lib",
+      "args": [],
+      "kwargs": {},
+      "status": "PENDING"
+    },
+    {
+      "id": "task_2",
+      "command": "check_manifest_ach",
+      "args": [],
+      "kwargs": {},
+      "status": "PENDING"
+    }
+  ]
+}
